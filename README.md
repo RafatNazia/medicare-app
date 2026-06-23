@@ -1,17 +1,23 @@
-# medicare_app
+# Medicare App 🏥
 
-A new Flutter project.
+A modern doctor appointment booking app built with Flutter.
+
+## Features
+- Browse doctors by specialty
+- Book appointments with date & time selection
+- View & cancel upcoming appointments
+- User profile with personal info
+- Search doctors by name or specialty
+
+## Tech Stack
+- Flutter (Dart)
+- Material Design 3
+
+## Screenshots
+(Add screenshots here)
 
 ## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```bash
+flutter pub get
+flutter run
+```
